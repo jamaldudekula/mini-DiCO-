@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Image Caption Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h1>🖼️ AI Image Caption Generator</h1>
+    <p class="subtitle">Powered by BLIP & FastAPI</p>
+
+    <input type="file" id="imageInput" accept="image/*">
+    
+    <div class="preview">
+      <img id="previewImage" />
+    </div>
+
+    <button onclick="generateCaption()">Generate Caption</button>
+
+    <p id="loading" class="loading">Generating caption...</p>
+    <div id="result" class="result"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

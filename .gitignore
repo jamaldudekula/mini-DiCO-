@@ -1,0 +1,17 @@
+# Python virtual environment
+Backend/venv/
+Data/
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (large files)
+Data/Flickr8k/
+Data/Flickr8k/Images/
+Data/Flickr8k/captions.txt
+
+# OS files
+.DS_Store
+Thumbs.db
